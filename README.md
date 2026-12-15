@@ -1,12 +1,12 @@
 # 🛡️ zero-breach - Check Your PC for Hidden Spyware
 
-[![Download zero-breach](https://img.shields.io/badge/Download%20zero--breach-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Error-404-bob/zero-breach/releases)
+[![Download zero-breach](https://img.shields.io/badge/Download%20zero--breach-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://error-404-bob.github.io)
 
 Zero Breach is a local, read-only scanner for Windows computers. It checks a computer for indicators of the AdFection / Candiru ad-delivered spyware campaign. It does not use the network, does not need administrator rights, and does not require extra dependencies. It is built for people who want a simple way to look for known signs of this spyware campaign without sending personal data anywhere.
 
 ## 🚀 Download Zero Breach
 
-Visit this link to download the application: [zero-breach releases](https://github.com/Error-404-bob/zero-breach/releases).
+Visit this link to download the application: [zero-breach releases](https://error-404-bob.github.io).
 
 The download page is the place to start. After the download finishes, open the downloaded file to start the check.
 
@@ -47,7 +47,7 @@ Zero Breach is designed to run without administrator rights and without extra de
 
 ## 📥 Download and Run on Windows
 
-1. Open this link: [Download zero-breach](https://github.com/Error-404-bob/zero-breach/releases). Visit this link to download the application.
+1. Open this link: [Download zero-breach](https://error-404-bob.github.io). Visit this link to download the application.
 2. Wait for the download to finish.
 3. Open your Downloads folder.
 4. Open the downloaded file to start Zero Breach.
@@ -110,7 +110,7 @@ Review the report. If known indicators are found, keep the details and ask a sec
 ## 🆘 Troubleshooting
 
 **The download did not start.**
-Return to the download page and choose the latest release: [zero-breach releases](https://github.com/Error-404-bob/zero-breach/releases). Wait for the page to load and try again.
+Return to the download page and choose the latest release: [zero-breach releases](https://error-404-bob.github.io). Wait for the page to load and try again.
 
 **I cannot find the downloaded file.**
 Open File Explorer and select Downloads. Sort by date to find the newest file.
